@@ -27,4 +27,15 @@ See: [table of proposed coding projects](https://github.com/GeomScale/gsoc2021/w
 
 ### Status and Timeline
 
-[Official timeline](https://developers.google.com/open-source/gsoc/timeline):
+Useful events from the [official timeline](https://developers.google.com/open-source/gsoc/timeline):
+
+ When   | What                  
+--------|----------------------
+February 19 | Mentoring organization application deadline     
+March 9 | List of accepted mentoring organizations published
+April 13 | Σtudent application deadline
+May 18 - Aug 17 | Student coding period 
+July 16 | Phase 1 evaluations                 
+August 23 - 30 | Final evaluations           
+
+
