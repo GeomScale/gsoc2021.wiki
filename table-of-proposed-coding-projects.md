@@ -5,7 +5,7 @@ Students, please look for a project that interests you in the table below. Befor
  Proposal                        | Mentors                  | Languages |
 ---------------------------------|--------------------------|-----------|
  [[MENTORS-COPY-THIS-TEMPLATE]]  |                          |           |
- [Monte Carlo integration](https://github.com/GeomScale/gsoc202/wiki/Monte-Carlo-integration) |  V Fisikopoulos, PZD Martires, S Kolb | C++/R |
+ [Monte Carlo integration](https://github.com/GeomScale/gsoc2021/wiki/Monte-Carlo-integration) |  V Fisikopoulos, PZD Martires, S Kolb | C++/R |
 
 
 All student applications will be discussed by the **GeomScale** mentor community, and proposals will be ranked considering factors such as quality, student's ability to successfully finish the project, and impact for the **GeomScale** project.  A finite number of slots will be granted to **GeomScale** by Google, if **GeomScale** is accepted as an org, thus only the best proposals will get chosen. This implies that it is possible that some ideas will not become GSoC projects even if they are supported by a good student application. 
