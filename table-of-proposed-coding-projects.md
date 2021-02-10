@@ -1,0 +1,14 @@
+Mentors, please edit this wiki page, and add your ideas to the table below.
+
+Students, please look for a project that interests you in the table below. Before emailing project mentors, please do at least one project **test** and post a link to your solution on the proposal's wiki page.
+
+ Proposal                        | Mentors                  | Languages |
+---------------------------------|--------------------------|-----------|
+ [[MENTORS-COPY-THIS-TEMPLATE]]  |                          |           |
+ [Monte Carlo integration](https://github.com/GeomScale/gsoc2020/wiki/Monte-Carlo-integration) |  V Fisikopoulos, PZD Martires, S Kolb | C++/R |
+
+
+All student applications will be discussed by the **GeomScale** mentor community, and proposals will be ranked considering factors such as quality, student's ability to successfully finish the project, and impact for the **GeomScale** project.  A finite number of slots will be granted to **GeomScale** by Google, if **GeomScale** is accepted as an org, thus only the best proposals will get chosen. This implies that it is possible that some ideas will not become GSoC projects even if they are supported by a good student application. 
+
+Students, if you are interested for a coding project related to **GeomScale** that is not listed above, please
+try to find mentors by posting a description of your project idea on the [ geomscale-gsoc google group](https://groups.google.com/forum/#!forum/geomscale-gsoc). If you find mentors, feel free to add your project idea to this wiki and write an application.
