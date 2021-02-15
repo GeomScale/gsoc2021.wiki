@@ -51,7 +51,7 @@ Students, please do one or more of the following tests before contacting the men
 
 :100: 
 **IMPORTANT:** For tips ask the mentors!
-
+:100:
 <br/>
 
 ## Solutions of tests
