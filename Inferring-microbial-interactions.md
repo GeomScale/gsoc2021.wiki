@@ -36,3 +36,23 @@ Students, please contact both mentors below after completing at least one of the
 
 - [Haris Zafeiropoulos](https://hariszaf.github.io/profile) <haris-zaf at hcmr.gr> is a PhD candidate in the Biology Department at University of Crete. His focus is on microbial ecology and ecosystem functioning at the microbial dimension by making use of bioinformatics and furhter computational approaches. He has contibuted to the implementation of the Python interface of `volesti`.
 
+
+## Tests
+Students, please do one or more of the following tests before contacting the mentors above.
+
+
+**Easy:** Compile and run `volesti`. Use the R extension to visualize sampling in a polytope.
+
+**Medium:** Use the R extension to sample on the flux space of the metabolic network of [E.coli](bigg.ucsd.edu/models/e_coli_core)
+
+**Hard:** Move the sample points returned from the **Medium** test in Python and plot the distributions of two co-ordinates (reaction fluxes).
+
+<br/>
+
+:100: 
+**IMPORTANT:** For tips ask the mentors!
+
+<br/>
+
+## Solutions of tests
+Students, please post a link to your test results here.
