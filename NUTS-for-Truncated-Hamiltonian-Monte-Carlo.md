@@ -1,5 +1,3 @@
-NUTS for Truncated Hamiltonian Monte Carlo
-
 ## Background  
 
 This project is about sampling from high dimensional log-concave distributions
