@@ -59,7 +59,7 @@ Students, please do one or more of the following tests before contacting the men
 
 - Easy: Download, compile and run a simple sampling example with both C++ and R interfaces of volesti. For example, you can sample points from a 100-dimensional cube using the HMC algorithm implemented in `volesti` for various distributions.  
 
--Medium: Add counters in C++ code of `volesti` to count the average number of reflections per HMC step. For different (a) integration time, (b) step length in ODE solver, (c) dimension, compute the PSRF/run-time and Effective Sample Size (ESS)/run-time for a large number of samples and report.  
+- Medium: Add counters in C++ code of `volesti` to count the average number of reflections per HMC step. For different (a) integration time, (b) step length in ODE solver, (c) dimension, compute the PSRF/run-time and Effective Sample Size (ESS)/run-time for a large number of samples and report.  
 
--Hard: Implement in C++ an approximate and an exact oracle for the gradient of the Spherical Gaussian distribution with unit variance and repeat the experiments requested by the `Medium test`. Compare the performances of two cases and report.
+- Hard: Implement in C++ an approximate and an exact oracle for the gradient of the Spherical Gaussian distribution with unit variance and repeat the experiments requested by the `Medium test`. Compare the performances of two cases and report.
 
