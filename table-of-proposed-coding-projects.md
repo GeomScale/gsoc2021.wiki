@@ -7,6 +7,8 @@ Students, please look for a project that interests you in the table below. Befor
  [[MENTORS-COPY-THIS-TEMPLATE]]  |                          |           |
  [Randomized LP solver](https://github.com/GeomScale/gsoc2020/wiki/Randomized-LP-solver) | E Tsigaridas, V Fisikopoulos, A Chalkis  | C++/R | 
  [Monte Carlo integration](https://github.com/GeomScale/gsoc2021/wiki/Monte-Carlo-integration) |  V Fisikopoulos, PZD Martires, S Kolb | C++/R |
+| 
+ [Inferring microbial interactions](https://github.com/GeomScale/gsoc2021/wiki/Inferring-microbial-interactions) | A Chalkis,  V Fisikopoulos, E Tsigaridas, H Zafeiropoulos | Python |
 
 
 
