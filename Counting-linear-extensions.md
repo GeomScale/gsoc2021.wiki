@@ -59,7 +59,7 @@ in Artificial Intelligence and Machine Learning.
 [7] Karzanov, A., and Khachiyan, L., 1. On the conductance of order Markov chains, Order, 1991
 [8] Stanley, Richard P., Two Poset Polytopes, Discrete & Computational Geometry, 1986
 
-##Mentors
+## Mentors
 
 - [Vissarion Fisikopoulos](https://vissarion.github.io) <vissarion.fisikopoulos at gmail.com> is an expert in mathematical software, computational geometry and optimization, and has previous GSOC mentoring experience with Boost C++ libraries (2016-2020) and the R-project (2017-2020).
 
@@ -67,7 +67,7 @@ in Artificial Intelligence and Machine Learning.
 
 - [Elias Tsigaridas](https://www-polsys.lip6.fr/~elias) <elias.tsigaridas at inria.fr> is an expert in computational nonlinear algebra and geometry with experience in mathematical software. He has contributed to the implementation, in C and C++, of several solving algorithms for various open source computer algebra libraries and has previous GSOC mentoring experience with the R-project (2019) and Geomscale (2020).
 
-##Tests
+## Tests
 
 - Easy: Download, compile and run a simple volume estimation example with both C++ and R interfaces of volesti.  
 - Medium: Implement a C++ random generator of order polytopes.  
