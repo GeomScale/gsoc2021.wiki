@@ -5,7 +5,7 @@ The different types of analysis for a metabolic network can be divided in *biase
 Up to now, *volestipy* supports an essential unbiased method, i.e uniform random sampling. 
 Aim of this project is to develop two fundamental biased methods for metabolic networks analysis in the `volestipy` framework and basic visualizations for such analyses.
 
-* **Flux Balanace Analysis (FBA):** a solution to the optimisation problem for maximing an objective function of interest, e.g biomass function, and 
+* **Flux Balanace Analysis (FBA):** a solution to the optimisation problem for maximiziing an objective function of interest, e.g biomass function, and 
 
 * **Flux Variability Analysis (FVA):** a widely used computational tool for evaluating the minimum and maximum range of each reaction flux.
 
