@@ -32,10 +32,7 @@ Students, please contact both mentors below after completing at least one of the
 
 - [Apostolos Chalkis](https://tolischal.github.io) <tolis.chal at gmail.com> is a PhD student in Computer Science. His research focuses on mathematical computing, optimization and computational finance. He has previous experience in GSoC 2018 and 2019 as a student under Org. `R-project`, implementing state-of-the-art algorithms for sampling from high dimensional multivariate distributions. He is one of the authors of `volesti`.
 
-- [Elias Tsigaridas](https://www-polsys.lip6.fr/~elias) <elias.tsigaridas at inria.fr> is an expert in computational nonlinear algebra and geometry with experience in mathematical software. He has contributed to the implementation, in C and C++, of several solving algorithms for various open source computer algebra libraries and has previous GSOC mentoring experience with the R-project (2019).
-
-- [Haris Zafeiropoulos](https://hariszaf.github.io/profile) <haris-zaf at hcmr.gr> is a PhD candidate in the Biology Department at University of Crete. His focus is on microbial ecology and ecosystem functioning at the microbial dimension by making use of bioinformatics and furhter computational approaches. He has contibuted to the implementation of the Python interface of `volesti`.
-
+- [Elias Tsigaridas](https://www-polsys.lip6.fr/~elias) <elias.tsigaridas at inria.fr> is an expert in computational nonlinear algebra and geometry with experience in mathematical software. He has contributed to the implementation, in C and C++, of several solving algorithms for various open source computer algebra libraries and has previous GSOC mentoring experience with the R-project (2019).  
 
 ## Tests
 Students, please do one or more of the following tests before contacting the mentors above.
