@@ -12,6 +12,7 @@ Students, please look for a project that interests you in the table below. Befor
  [Counting linear extensions](https://github.com/GeomScale/gsoc2021/wiki/Counting-linear-extensions) | V Fisikopoulos, Z Zafeirakopoulos, E Tsigaridas | C++ |
  [Adaptive Bayesian learning of posterior distributions](https://github.com/GeomScale/gsoc2021/wiki/Adaptive-Bayesian-learning-of-posterior-distributions) | A Chalkis,  V Fisikopoulos, E Tsigaridas | C++/R |
 [Towards a metabolic network toolkit](https://github.com/GeomScale/gsoc2021/wiki/Towards-a-metabolic-network-analysis-toolkit) | A Chalkis,  V Fisikopoulos, E Tsigaridas, H Zafeiropoulos | Python |
+[Apothesis: an open source C++ package for kinetic Monte Carlo](https://github.com/GeomScale/gsoc2021/wiki/Apothesis:-an-open-source-'C--'-software-for-studying-deposition-processes-via-the-kinetic-Monte-Carlo) | N Cheimarios, V Fisikopoulos | C++ | 
 
 
 All student applications will be discussed by the **GeomScale** mentor community, and proposals will be ranked considering factors such as quality, student's ability to successfully finish the project, and impact for the **GeomScale** project.  A finite number of slots will be granted to **GeomScale** by Google, if **GeomScale** is accepted as an org, thus only the best proposals will get chosen. This implies that it is possible that some ideas will not become GSoC projects even if they are supported by a good student application. 
