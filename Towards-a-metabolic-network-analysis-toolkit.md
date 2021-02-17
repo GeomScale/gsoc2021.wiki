@@ -28,7 +28,7 @@ The project could be split in the following tasks:
 
 ## Expected impact
 
-This project will benefit the most the `volestipy` library as it will allow to it to run a great distance in becoming a toolbox for the analysis of metabolic networks. Such a toolbox would be of high value to researches from a great range of biological fields, from personalized medicine to ecosystems resolution.
+This project will benefit the most the `volestipy` library as it will allow it to run a great distance in becoming a toolbox for the analysis of metabolic networks. Such a toolbox would be of high value to researches from a great range of biological fields, from personalized medicine to ecosystems resolution.
 
 ## Mentors
 Students, please contact both mentors below after completing at least one of the tests below.
