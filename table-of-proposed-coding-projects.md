@@ -10,7 +10,7 @@ Students, please look for a project that interests you in the table below. Befor
  [Monte Carlo integration](https://github.com/GeomScale/gsoc2021/wiki/Monte-Carlo-integration) |  V Fisikopoulos, PZD Martires, S Kolb | C++/R |
  [Inferring microbial interactions](https://github.com/GeomScale/gsoc2021/wiki/Inferring-microbial-interactions) | A Chalkis, E Tsigaridas | Python |
  [NUTS for Truncated Hamiltonian Monte Carlo](https://github.com/GeomScale/gsoc2021/wiki/NUTS-for-Truncated-Hamiltonian-Monte-Carlo) | M Papachristou, E Tsigaridas, V Fisikopoulos | C++ |
- [Counting linear extensions](https://github.com/GeomScale/gsoc2021/wiki/Counting-linear-extensions) | Z Zafeirakopoulos, E Tsigaridas | C++ |
+ [Counting linear extensions](https://github.com/GeomScale/gsoc2021/wiki/Counting-linear-extensions) | C Konaxis, Z Zafeirakopoulos, E Tsigaridas | C++ |
  [Adaptive Bayesian learning of posterior distributions](https://github.com/GeomScale/gsoc2021/wiki/Adaptive-Bayesian-learning-of-posterior-distributions) | M Papachristou, A Chalkis | C++/R |
 [Towards a metabolic network toolkit](https://github.com/GeomScale/gsoc2021/wiki/Towards-a-metabolic-network-analysis-toolkit) | H Zafeiropoulos, A Chalkis | Python |
 [Apothesis: an open source C++ package for kinetic Monte Carlo](https://github.com/GeomScale/gsoc2021/wiki/Apothesis:-an-open-source-'C--'-software-for-studying-deposition-processes-via-the-kinetic-Monte-Carlo) | N Cheimarios, V Fisikopoulos | C++ | 
