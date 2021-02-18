@@ -53,11 +53,17 @@ in Artificial Intelligence and Machine Learning.
 [1] Muise, C. and Beck, J. and McIlraith, S., Optimal Partial-Order Plan Relaxation via MaxSAT, Journal of Artificial Intelligence Research, 2016
 
 [2] T. Niinimaki and P. Parviainen and M. Koivisto, Structure Discovery in Bayesian Networks by Sampling Partial Orders, Journal of Machine Learning Research, 2016
+
 [3] Brightwell, G. and Winkler, P., Counting linear extensions, Order, 1991
+
 [4] De Loof, K.; De Meyer, H.; and De Baets, B., Exploiting the lattice of ideals representation of a poset, Fundamenta Informaticae, 2006
+
 [5] Kangas, K.; Hankala, T.; Niinimaki, T.; and Koivisto, M., Counting linear extensions of sparse posets, In Proceedings of the 25th International Joint Conference on Artificial Intelligence, 2016 
+
 [6] T. Talvitie and K. Kangas and T. Niinimaki and M. Koivisto, Counting Linear Extensions in Practice : MCMC versus Exponential Monte Carlo, Thirty-Second AAAI Conference on Artificial Intelligence, 2018
+
 [7] Karzanov, A., and Khachiyan, L., 1. On the conductance of order Markov chains, Order, 1991
+
 [8] Stanley, Richard P., Two Poset Polytopes, Discrete & Computational Geometry, 1986
 
 ## Mentors
