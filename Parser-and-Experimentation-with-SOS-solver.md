@@ -1,23 +1,33 @@
 ## Overview 
 
-This project aims to expand the usability of the experimental (interior point) solver for SOS (sum of squares polynomials)
+This project aims to expand the usability of the experimental (interior point) optimization solver for SOS (sum of squares) polynomials
 by providing adequate parsers and a database of reference data for experiments.
 
 ## Related work
 
-
+In GSoC 2020 there was a project that resulted an implementation of the 
+homogeneous interior point algorithm for non-symmetric convex optimization from [B1] and [B2]. This leads to an optimization algorithm over the cone of SOS polynomial [B3].
 
 References:
-[B1]
+[B1] A. Skajaa and Y. Ye, [A homogeneous interior-point algorithm for nonsymmetric convex conic optimization](https://web.stanford.edu/~yyye/nonsymmhsdimp.pdf), Mathematical Programming Ser. A, 150 (2015), pp. 391-422. 
+
+[B2] D. Papp and S. Yıldız. On “A homogeneous interior-point algorithm for nonsymmetric convex conic optimization”. https://arxiv.org/abs/1712.00492
+
+[B3] Papp, D; Yildiz, S: [Sum-of-squares optimization without semidefinite programming](https://arxiv.org/abs/1712.01792). SIAM Journal on Optimization 29(1), 2019, pp. 822-851. 
+
+[B4] https://github.com/bentonatura/volume_approximation/blob/sos/include/sos/README.md
 
 
 ## Details of your coding project
+
+The project targets efficient parsers for univariate and multivariate polynomials to be used as an input to the SOS solver.
+Various, user-friendly, input formats should be considered. In addition, we aim to build a data base of optimization problems for SOS, mainly coming for (2-player) continuous games, that we will use to perform extensive experiments to fine tune the existing implementation. 
 
 
 ## Expected impact
 
 The projects will provide GeomScale with state-of-the-art SOS solver for SOS programs 
-that will be software of reference for the problem.
+that will be the software of reference for the problem.
 
 ## Mentors
 
@@ -33,8 +43,7 @@ Students, please contact the mentors after completing at least one of the tests 
 Students, please do one or more of the following tests before contacting the mentors above.
 
 - Easy: compile and run VolEsti and the SOS solver and run some easy experiments.
-- Medium: Implement parser for univariate polynomials to be used for input in the SOS solver
-- Hard: Modify the solver to use a matrix library other than MKL and Eigen.
+- Medium: Modify the solver to use a matrix library other than MKL and Eigen.
 
 ## Solutions of tests
 
