@@ -61,7 +61,7 @@ in Artificial Intelligence and Machine Learning.
 
 ## Mentors
 
-- [Zafeirakis Zafeirakopoulos](http://zaf.zafeirakopoulos.info/index.html) <zafeirakopoulos at gmai.com> is an expert in implementing and benchmarking geometric and algebraic algorithms and has previous GSOC experience with R-project and Geomscale (2018, 2019 and 2020).  
+- [Matias Bender](http://page.math.tu-berlin.de/~mbender/) <matibender at gmail.com> holds a PhD on algebraic algorithms and he is an expert computational algebra.  
 
 - [Elias Tsigaridas](https://www-polsys.lip6.fr/~elias) <elias.tsigaridas at inria.fr> is an expert in computational nonlinear algebra and geometry with experience in mathematical software. He has contributed to the implementation, in C and C++, of several solving algorithms for various open source computer algebra libraries and has previous GSOC mentoring experience with the R-project (2019) and Geomscale (2020).
 
