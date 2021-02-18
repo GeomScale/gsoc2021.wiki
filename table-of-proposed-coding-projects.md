@@ -12,7 +12,7 @@ Students, please look for a project that interests you in the table below. Befor
  [NUTS for Truncated Hamiltonian Monte Carlo](https://github.com/GeomScale/gsoc2021/wiki/NUTS-for-Truncated-Hamiltonian-Monte-Carlo) | M Papachristou,  V Fisikopoulos, E Tsigaridas | C++ |
  [Counting linear extensions](https://github.com/GeomScale/gsoc2021/wiki/Counting-linear-extensions) | Z Zafeirakopoulos, E Tsigaridas | C++ |
  [Adaptive Bayesian learning of posterior distributions](https://github.com/GeomScale/gsoc2021/wiki/Adaptive-Bayesian-learning-of-posterior-distributions) | A Chalkis,  M Papachristou, E Tsigaridas | C++/R |
-[Towards a metabolic network toolkit](https://github.com/GeomScale/gsoc2021/wiki/Towards-a-metabolic-network-analysis-toolkit) | A Chalkis, H Zafeiropoulos | Python |
+[Towards a metabolic network toolkit](https://github.com/GeomScale/gsoc2021/wiki/Towards-a-metabolic-network-analysis-toolkit) | H Zafeiropoulos, A Chalkis | Python |
 [Apothesis: an open source C++ package for kinetic Monte Carlo](https://github.com/GeomScale/gsoc2021/wiki/Apothesis:-an-open-source-'C--'-software-for-studying-deposition-processes-via-the-kinetic-Monte-Carlo) | N Cheimarios, V Fisikopoulos | C++ | 
 [Maximum likelihood estimation of a multidimensional log-concave density](https://github.com/GeomScale/gsoc2021/wiki/Maximum-likelihood-estimation-of-a-multidimensional-log-concave-density) | A Chalkis, V Fisikopoulos | C++/R | 
 
