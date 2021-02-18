@@ -8,7 +8,7 @@ Students, please look for a project that interests you in the table below. Befor
  [Randomized LP solver](https://github.com/GeomScale/gsoc2020/wiki/Randomized-LP-solver) | E Tsigaridas, V Fisikopoulos, A Chalkis  | C++/R | 
  [Monte Carlo integration](https://github.com/GeomScale/gsoc2021/wiki/Monte-Carlo-integration) |  V Fisikopoulos, PZD Martires, S Kolb | C++/R |
  [Inferring microbial interactions](https://github.com/GeomScale/gsoc2021/wiki/Inferring-microbial-interactions) | A Chalkis,  V Fisikopoulos, E Tsigaridas, H Zafeiropoulos | Python |
- [NUTS for Truncated Hamiltonian Monte Carlo](https://github.com/GeomScale/gsoc2021/wiki/NUTS-for-Truncated-Hamiltonian-Monte-Carlo) | A Chalkis,  V Fisikopoulos, E Tsigaridas | C++ |
+ [NUTS for Truncated Hamiltonian Monte Carlo](https://github.com/GeomScale/gsoc2021/wiki/NUTS-for-Truncated-Hamiltonian-Monte-Carlo) | M Papachristou,  V Fisikopoulos, E Tsigaridas | C++ |
  [Counting linear extensions](https://github.com/GeomScale/gsoc2021/wiki/Counting-linear-extensions) | V Fisikopoulos, Z Zafeirakopoulos, E Tsigaridas | C++ |
  [Adaptive Bayesian learning of posterior distributions](https://github.com/GeomScale/gsoc2021/wiki/Adaptive-Bayesian-learning-of-posterior-distributions) | A Chalkis,  V Fisikopoulos, E Tsigaridas | C++/R |
 [Towards a metabolic network toolkit](https://github.com/GeomScale/gsoc2021/wiki/Towards-a-metabolic-network-analysis-toolkit) | A Chalkis,  V Fisikopoulos, E Tsigaridas, H Zafeiropoulos | Python |
