@@ -51,6 +51,7 @@ in Artificial Intelligence and Machine Learning.
 
 
 [1] Muise, C. and Beck, J. and McIlraith, S., Optimal Partial-Order Plan Relaxation via MaxSAT, Journal of Artificial Intelligence Research, 2016
+
 [2] T. Niinimaki and P. Parviainen and M. Koivisto, Structure Discovery in Bayesian Networks by Sampling Partial Orders, Journal of Machine Learning Research, 2016
 [3] Brightwell, G. and Winkler, P., Counting linear extensions, Order, 1991
 [4] De Loof, K.; De Meyer, H.; and De Baets, B., Exploiting the lattice of ideals representation of a poset, Fundamenta Informaticae, 2006
