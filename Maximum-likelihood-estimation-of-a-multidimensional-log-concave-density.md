@@ -23,9 +23,11 @@ The aim is the new implementation to be the most efficient among existing open s
 
 ## Mentors
 
+- [Ioannis Psarros](https://ipsarros.github.io/) <ipsarros at di.uoa.gr> is a postdoctoral researcher at the University of Bonn. He is an expert in Geometric approximation algorithms and Mathematical computing.
+
 - [Apostolos Chalkis](https://tolischal.github.io) <tolis.chal at gmail.com> is a PhD student in Computer Science. His research focuses on mathematical computing, optimization and computational finance. He has previous experience in GSoC 2018 and 2019 as a student under Org. `R-project`, implementing state-of-the-art algorithms for sampling from high dimensional multivariate distributions. He was GSOC mentor in three projects with Geomscale (2020). He is one of the authors of `volesti`.
 
-- [Vissarion Fisikopoulos](https://vissarion.github.io) <vissarion.fisikopoulos at gmail.com> is an expert in mathematical software, computational geometry and optimization, and has previous GSOC mentoring experience with Boost C++ libraries (2016-2020) and the R-project (2017-2020).
+
 
 ## Tests
 
