@@ -1,3 +1,11 @@
+---
+:warning:   **NOTE** 
+
+This year students will be focused on a 175-hour project over a 10-week coding period, so please adjust your projects accordingly.
+For all the changes that GSoC 2021 brings refer to the [official website](https://opensource.googleblog.com/2020/10/google-summer-of-code-2021-is-bringing.html).
+
+---
+
 Mentors, please edit this wiki page, and add your ideas to the table below.
 
 Students, please look for a project that interests you in the table below. Before emailing project mentors, please do at least one project **test** and post a link to your solution on the proposal's wiki page.
