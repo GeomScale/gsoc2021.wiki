@@ -22,7 +22,7 @@ The projects will provide GeomScale with efficient methods to detect low volatil
 
 ## Mentors
 
-- [Bachelard Cyril](https://olz.ch/en/about-us/team/cyril-bachelard) <Cyril.Bachelard at olz.ch> holds a master's degree in economics and has further completed studies in mathematics, statistics and computer science while working at OLZ. He works on the area of Quantitative Research, risk forecasting and optimization models. 
+- [Bachelard Cyril](https://olz.ch/en/about-us/team/cyril-bachelard) <Cyril.Bachelard at olz.ch> is a PhD student on Algorithmic Sampling and Portfolio Optimization. His is an expert on Quantitative Research, risk forecasting and optimization models. He holds a master's degree in economics and has further completed studies in mathematics, statistics and computer science. 
 
 - [Apostolos Chalkis](https://tolischal.github.io) <tolis.chal at gmail.com> is a PhD student in Computer Science. His research focuses on mathematical computing, optimization and computational finance. He has previous experience in GSoC 2018 and 2019 as a student under Org. `R-project`, implementing state-of-the-art algorithms for sampling from high dimensional multivariate distributions. He was GSOC mentor in three projects with Geomscale (2020). He is one of the authors of `volesti`.
 
