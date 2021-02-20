@@ -50,7 +50,7 @@ Students, please do one or more of the following tests before contacting the men
 
 - Easy: compile and run `volesti`. Use the R extension to visualize sampling in a polytope.
 - Medium: Implement in C++ acceptance rejection sampling for the case of a smooth univariate truncated density.
-- Hard: Implement in C++ Metropolis-Hasings for the case of a smooth univariate truncated density.
+- Hard: Implement in C++ Metropolis-Hastings for the case of a smooth univariate truncated density.
 
 ## Solutions of tests
 
