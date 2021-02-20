@@ -49,7 +49,7 @@ Students, please contact the first and the third mentor after completing at leas
 Students, please do one or more of the following tests before contacting the mentors above.
 
 - Easy: compile and run `volesti`. Use the R extension to visualize sampling in a polytope.
-- Medium: Implement in C++ acceptance rejection sampling for the case of a smooth univariate truncated density.
+- Medium: Implement in C++ Acceptance-Rejection sampling for the case of a smooth univariate truncated density.
 - Hard: Implement in C++ Metropolis-Hastings for the case of a smooth univariate truncated density.
 
 ## Solutions of tests
