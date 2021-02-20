@@ -24,6 +24,7 @@ Students, please look for a project that interests you in the table below. Befor
 [Apothesis: an open source C++ package for kinetic Monte Carlo](https://github.com/GeomScale/gsoc2021/wiki/Apothesis:-an-open-source-'C--'-software-for-studying-deposition-processes-via-the-kinetic-Monte-Carlo) | N Cheimarios, V Fisikopoulos | C++ | 
 [Maximum likelihood estimation of a multidimensional log-concave density](https://github.com/GeomScale/gsoc2021/wiki/Maximum-likelihood-estimation-of-a-multidimensional-log-concave-density) | I Psarros, A Chalkis, C Konaxis | C++/R | 
 [Detecting low volatility anomaly in stock markets](https://github.com/GeomScale/gsoc2021/wiki/Detecting-low-volatility-anomaly-in-stock-markets) | C Bachelard , A Chalkis, V Fisikopoulos, E Tsigaridas | C++/R | 
+[Sampling from a parametric polynomial curve](https://github.com/GeomScale/gsoc2021/wiki/Sampling-from-a-parametric-polynomial-curve) | A Chalkis, C Katsamaki, J Tonelli Cueto | C++/R | 
 
 
 All student applications will be discussed by the **GeomScale** mentor community, and proposals will be ranked considering factors such as quality, student's ability to successfully finish the project, and impact for the **GeomScale** project.  A finite number of slots will be granted to **GeomScale** by Google, if **GeomScale** is accepted as an org, thus only the best proposals will get chosen. This implies that it is possible that some ideas will not become GSoC projects even if they are supported by a good student application. 
