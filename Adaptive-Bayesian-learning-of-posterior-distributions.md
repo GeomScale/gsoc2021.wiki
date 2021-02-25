@@ -19,22 +19,24 @@ The algorithm in [1] does not use MCMC sampling. In particular, the importance f
 is a product of k univariate of Student-t densities and a k-dimensional betaLiouville density.
 The parameters of the densities and the number of components in the mixtures are adaptively
 optimized along the Monte Carlo sampling. Their motivation comes from sophisticated Bayesian
-models from econometrics. Our basic idea is based on [2] celebrated theorem which states that
+models from econometrics. The basic idea is based on a well known theorem which states that
 the posterior density can be written as a product of n univariate marginal densities and a
 n-dimensional copula density for which the marginal probability of each variable is a uniform
-density on (0, 1).
+density on [0, 1].
 
 ## Details of your coding project  
 
 The implementation of the student will be an addition to C++ `volesti` package. She/he will (a)
 implement exact sampling from univariate t-student, beta, Dirichlet and finite mixture of
-beta-Liouville densities, (b) a minimizer function for chi-squared distance between two densities,
+beta-Liouville densities, (b) implement a minimizer function for chi-squared distance between two densities,
 (c) implement adaptive importance sampling algorithm and (d) implement non-adaptive importance sampling algorithm.
 
 ## Expected impact  
 
 The impact will be really important in Bayesian inference, multivariate integration and certain applications
 in econometrics
+
+[1] Importance sampling from posterior distributions using copula-like approximations, P. Dellaportas, G.Tsionas, 2019.  
 
 ## Mentors
 
