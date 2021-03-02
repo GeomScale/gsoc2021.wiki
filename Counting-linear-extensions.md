@@ -66,6 +66,8 @@ in Artificial Intelligence and Machine Learning.
 
 [8] Stanley, Richard P., Two Poset Polytopes, Discrete & Computational Geometry, 1986
 
+[9] Matias von Bell, Benjamin Braun, Derek Hanely, Khrystyna Serhiyenko, Julianne Vega, Andrés R. Vindas-Meléndez, Martha Yip, [Triangulations, order polytopes, and generalized snake posets](https://arxiv.org/pdf/2102.11306.pdf), preprint, 2021.
+
 ## Mentors
 
 - [Matias Bender](http://page.math.tu-berlin.de/~mbender/) <matibender at gmail.com> holds a PhD on algebraic algorithms and he is an expert computational algebra.  
