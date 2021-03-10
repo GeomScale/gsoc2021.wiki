@@ -5,8 +5,8 @@ This wiki will be the central hub of information regarding the **GeomScale** par
 
 Everyone who wants to participate in Google Summer of Code with **GeomScale** should:
 - read the [GSoC Overview](https://github.com/boostorg/boost/wiki/Google-Summer-of-Code%3A-Overview) and [Google FAQ](https://developers.google.com/open-source/gsoc/faq) so you know how GSoC works,
-- join **GeomScale** community channel on [gitter](https://gitter.im/GeomScale/community?utm_source=share-link&utm_medium=link&utm_campaign=share-link) where discussions about projects will take place,
-- join our [mailing list](https://groups.google.com/g/geomscale-gsoc) which is mainly for announcements. 
+- join our [mailing list](https://groups.google.com/g/geomscale-gsoc) where discussions and announcements about projects will take place, 
+- join **GeomScale** community channel on [gitter](https://gitter.im/GeomScale/community?utm_source=share-link&utm_medium=link&utm_campaign=share-link), which is mostly for real time communication.
 
 ### Overview of the program
 
