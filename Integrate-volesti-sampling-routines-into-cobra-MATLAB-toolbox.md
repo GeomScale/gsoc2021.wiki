@@ -11,9 +11,7 @@ Multiphase Phase Monte Carlo Sampling (MMCS) algorithm in [1] (in a development 
 
 The aim of the project is to integrate the C++ implementation of MMCS algorithm of volesti into [cobra MATLAB toolbox](https://opencobra.github.io/cobratoolbox/stable/). The student:  
 * has to read and follow the [instructions](https://opencobra.github.io/cobratoolbox/latest/contributing.html) of how to contribute C++ code in cobra toolbox.  
-* will prepare and submit a contribution.  
-
-The code has to be integrated into cobra toolbox as a submodule. Thus, the student will work in a new GeomScale repository in github.  
+* will prepare and submit a contribution.   
 
 
 ## Expected impact
