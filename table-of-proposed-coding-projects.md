@@ -22,7 +22,7 @@ Students, please look for a project that interests you in the table below. Befor
 [Maximum likelihood estimation of a multidimensional log-concave density](https://github.com/GeomScale/gsoc2021/wiki/Maximum-likelihood-estimation-of-a-multidimensional-log-concave-density) | A Chalkis, I Psarros, C Konaxis | C++/R | 
 [Detecting low volatility anomaly in stock markets](https://github.com/GeomScale/gsoc2021/wiki/Detecting-low-volatility-anomaly-in-stock-markets) | A Chalkis, C Bachelard , V Fisikopoulos, E Tsigaridas | C++/R | 
 [Sampling from a parametric polynomial curve](https://github.com/GeomScale/gsoc2021/wiki/Sampling-from-a-parametric-polynomial-curve) | A Chalkis, C Katsamaki, J Tonelli Cueto | C++/R |  
- [Integrate volesti sampling routines into cobra MATLAB toolbox](https://github.com/GeomScale/gsoc2021/wiki/Integrate-volesti-sampling-routines-into-cobra-MATLAB-toolbox) | E Tsigaridas, A Chalkis, V Fisikopoulos | C++/MATLAB |
+ [Integrate volesti sampling routines into cobra MATLAB toolbox](https://github.com/GeomScale/gsoc2021/wiki/Integrate-volesti-sampling-routines-into-cobra-MATLAB-toolbox) | E Tsigaridas, V Fisikopoulos, A Chalkis | C++/MATLAB |
 
 
 All student applications will be discussed by the **GeomScale** mentor community, and proposals will be ranked considering factors such as quality, student's ability to successfully finish the project, and impact for the **GeomScale** project.  A finite number of slots will be granted to **GeomScale** by Google, if **GeomScale** is accepted as an org, thus only the best proposals will get chosen. This implies that it is possible that some ideas will not become GSoC projects even if they are supported by a good student application. 
