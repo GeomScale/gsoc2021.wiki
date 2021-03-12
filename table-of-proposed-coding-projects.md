@@ -17,7 +17,7 @@ Students, please look for a project that interests you in the table below. Befor
 [Parser and Experimentation with SOS solver](https://github.com/GeomScale/gsoc2021/wiki/Parser-and-Experimentation-with-SOS-solver) | V Fisikipoulos, E Tsigaridas | C++ | 
  [Monte Carlo integration](https://github.com/GeomScale/gsoc2021/wiki/Monte-Carlo-integration) |  V Fisikopoulos, PZD Martires, S Kolb | C++/R |
  [Inferring microbial interactions](https://github.com/GeomScale/gsoc2021/wiki/Inferring-microbial-interactions) | E Tsigaridas, A Chalkis,  Z Zafeirakopoulos | Python |
- [NUTS for Truncated Hamiltonian Monte Carlo](https://github.com/GeomScale/gsoc2021/wiki/NUTS-for-Truncated-Hamiltonian-Monte-Carlo) | M V Fisikopoulos, Papachristou, E Tsigaridas | C++ |
+ [NUTS for Truncated Hamiltonian Monte Carlo](https://github.com/GeomScale/gsoc2021/wiki/NUTS-for-Truncated-Hamiltonian-Monte-Carlo) | V Fisikopoulos, M Papachristou, E Tsigaridas | C++ |
  [Counting linear extensions](https://github.com/GeomScale/gsoc2021/wiki/Counting-linear-extensions) | E Tsigaridas, M Bender | C++ |
 [Maximum likelihood estimation of a multidimensional log-concave density](https://github.com/GeomScale/gsoc2021/wiki/Maximum-likelihood-estimation-of-a-multidimensional-log-concave-density) | A Chalkis, I Psarros, C Konaxis | C++/R | 
 [Detecting low volatility anomaly in stock markets](https://github.com/GeomScale/gsoc2021/wiki/Detecting-low-volatility-anomaly-in-stock-markets) | A Chalkis, C Bachelard , V Fisikopoulos, E Tsigaridas | C++/R | 
