@@ -21,7 +21,6 @@ Students, please look for a project that interests you in the table below. Befor
  [Counting linear extensions](https://github.com/GeomScale/gsoc2021/wiki/Counting-linear-extensions) | M Bender, E Tsigaridas | C++ |
  [Adaptive Bayesian learning of posterior distributions](https://github.com/GeomScale/gsoc2021/wiki/Adaptive-Bayesian-learning-of-posterior-distributions) | M Papachristou, C Konaxis, A Chalkis | C++/R |
 [Towards a metabolic network toolkit](https://github.com/GeomScale/gsoc2021/wiki/Towards-a-metabolic-network-analysis-toolkit) | H Zafeiropoulos, A Chalkis | Python |
-[Apothesis: an open source C++ package for kinetic Monte Carlo](https://github.com/GeomScale/gsoc2021/wiki/Apothesis:-an-open-source-'C--'-software-for-studying-deposition-processes-via-the-kinetic-Monte-Carlo) | N Cheimarios, V Fisikopoulos | C++ | 
 [Maximum likelihood estimation of a multidimensional log-concave density](https://github.com/GeomScale/gsoc2021/wiki/Maximum-likelihood-estimation-of-a-multidimensional-log-concave-density) | I Psarros, A Chalkis, C Konaxis | C++/R | 
 [Detecting low volatility anomaly in stock markets](https://github.com/GeomScale/gsoc2021/wiki/Detecting-low-volatility-anomaly-in-stock-markets) | C Bachelard , A Chalkis, V Fisikopoulos, E Tsigaridas | C++/R | 
 [Sampling from a parametric polynomial curve](https://github.com/GeomScale/gsoc2021/wiki/Sampling-from-a-parametric-polynomial-curve) | A Chalkis, C Katsamaki, J Tonelli Cueto | C++/R | 
