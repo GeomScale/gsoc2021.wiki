@@ -1,7 +1,7 @@
 ## Overview 
 
 This project aims to expand the usability of the experimental (interior point) optimization solver for SOS (sum of squares) polynomials
-by providing adequate parsers and a database of reference data for experiments.
+by providing adequate parsers and a database of reference data for experiments coming from 2-player 0-sum continuous games [B5]. 
 
 ## Related work
 
@@ -17,6 +17,7 @@ References:
 
 [B4] https://github.com/bentonatura/volume_approximation/blob/sos/include/sos/README.md
 
+[B5] Parrilo, P. A. (2006, December). Polynomial games and sum of squares optimization. In Proceedings of the 45th IEEE Conference on Decision and Control (pp. 2855-2860). IEEE.
 
 ## Details of your coding project
 
@@ -27,7 +28,7 @@ Various, user-friendly, input formats should be considered. In addition, we aim 
 ## Expected impact
 
 The projects will provide GeomScale with state-of-the-art SOS solver for SOS programs 
-that will be the software of reference for the problem.
+that will be the software of reference for the problem. A thorough study for problems coming from game theory is also expected.
 
 ## Mentors
 
