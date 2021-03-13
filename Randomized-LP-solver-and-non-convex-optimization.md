@@ -1,8 +1,7 @@
 ## Overview 
 
-The project targets has two goals. 
+The project targets has two directions. 
 The first is a state-of-the-art implementation for solving LP, based on sampling and randomized tools. We are going to employ uniform and exponential sampling and various random walks to create a prototype implementation. In the sequel, the student has to make a list with all the open source LP solvers and to compare the run-times with our new solver.  
-This project is connected but still independent from [randomized SDP solver project](https://github.com/GeomScale/gsoc2020/wiki/Randomized-SDP-solver).
 
 The second direction considers sampling techniques in non-convex optimization. The goal is to verify experimentally (and obtain additional insight) that in s certain setting the computational complexity  of  sampling  algorithms  scales  linearly  with dimension of the model
 while the complexity of optimization scales exponentially.
