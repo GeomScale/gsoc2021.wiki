@@ -14,7 +14,7 @@ Students, please look for a project that interests you in the table below. Befor
 ---------------------------------|--------------------------|-----------|
  [[MENTORS-COPY-THIS-TEMPLATE]]  |                          |           |
  [Randomized LP solver and non-convex optimization](https://github.com/GeomScale/gsoc2021/wiki/Randomized-LP-solver-and-non-convex-optimization) | E Tsigaridas, F Rouillier  | C++/R | 
-[Parser and Experimentation with SOS solver](https://github.com/GeomScale/gsoc2021/wiki/Parser-and-Experimentation-with-SOS-solver) | V Fisikipoulos, E Tsigaridas | C++ | 
+[Two player zero sum continuous games with an SOS solver](https://github.com/GeomScale/gsoc2021/wiki/Two-player-zero-sum-continuous-games-with-an-SOS-solver) | V Fisikipoulos, E Tsigaridas | C++ | 
  [Monte Carlo integration](https://github.com/GeomScale/gsoc2021/wiki/Monte-Carlo-integration) |  V Fisikopoulos, PZD Martires, S Kolb | C++/R |
  [Inferring microbial interactions](https://github.com/GeomScale/gsoc2021/wiki/Inferring-microbial-interactions) | E Tsigaridas, A Chalkis,  Z Zafeirakopoulos | Python |
  [NUTS for Truncated Hamiltonian Monte Carlo](https://github.com/GeomScale/gsoc2021/wiki/NUTS-for-Truncated-Hamiltonian-Monte-Carlo) | V Fisikopoulos, M Papachristou, E Tsigaridas | C++ |
