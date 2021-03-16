@@ -21,6 +21,9 @@ The student will implement (a) the MCMC integration algorithm in [2] (b) approxi
 
 The aim is the new implementation to be the most efficient among existing open source software packages for non-parametric density estimation.
 
+[1] Madeleine Cule, Richard Samworth, Michael Stewart, Maximum likelihood estimation of a multi‐dimensional log‐concave density, 2010.  
+[2] Laszlo Lovasz, Santosh Vempala, Fast Algorithms for Logconcave Functions: Sampling, Rounding, Integration and Optimization, 2006.  
+
 ## Mentors
 
 - [Apostolos Chalkis](https://tolischal.github.io) <tolis.chal at gmail.com> is a PhD student in Computer Science. His research focuses on mathematical computing, optimization and computational finance. He has previous experience in GSoC 2018 and 2019 as a student under Org. `R-project`, implementing state-of-the-art algorithms for sampling from high dimensional multivariate distributions. He was GSOC mentor in three projects with Geomscale (2020). He is one of the authors of `volesti`.
