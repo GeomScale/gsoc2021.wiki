@@ -4,7 +4,7 @@ Modern non-parametric density estimation is a crucial problem that appears in ma
 in computational statistics, machine learning and Bayesian inference. In [1] they provide a 
 Maximum likelihood estimation of a multidimensional log-concave density given a set of `n` i.i.d.
 observations. They combine techniques from computational geometry and from non-differentiable
-convex optimisation. The algorithm is implemented in `CRAN` package `LogConcDEAD`. However, the
+convex optimization. The algorithm is implemented in `CRAN` package `LogConcDEAD`. However, the
 algorithm requires the computation of a triangulation of the point-set. Thus, the run-time grows
 exponentially to the dimension and the efficiency of the algorithm is limited for dimensions larger
 than say ~20. The same holds for the methods in [3, 4]. The student will implement an approximation algorithm based in [1] using 
@@ -21,10 +21,11 @@ The student will implement (a) the MCMC integration algorithm in [2] (b) approxi
 
 The aim is the new implementation to be the most efficient among existing open source software packages for non-parametric density estimation.
 
-[1] Madeleine Cule, Richard Samworth, Michael Stewart, Maximum likelihood estimation of a multi‐dimensional log‐concave density, 2010.  
-[2] Laszlo Lovasz, Santosh Vempala, Fast Algorithms for Logconcave Functions: Sampling, Rounding, Integration and Optimization, 2006.  
-[3] Elina Robeva, Bernd Sturmfels, Ngoc Tran, Caroline Uhler, Maximum Likelihood Estimation for Totally Positive Log-Concave Densities, 2018.  
-[4] Alexandros Grosdos, Alexander Heaton, Kaie Kubjas, Olga Kuznetsova, Georgy Scholten, Miruna-Stefana Sorea, Exact Solutions in Log-Concave Maximum Likelihood Estimation, 2020.  
+[1] M. Cule, R. Samworth, M. Stewart, Maximum likelihood estimation of a multi‐dimensional log‐concave density, 2010.  
+[2] L. Lovasz, S. Vempala, Fast Algorithms for Logconcave Functions: Sampling, Rounding, Integration and Optimization, 2006.  
+[3] E. Robeva, B. Sturmfels, N. Tran, C. Uhler, Maximum Likelihood Estimation for Totally Positive Log-Concave Densities, 2018.  
+[4] A. Grosdos, A. Heaton, K. Kubjas, O. Kuznetsova, G. Scholten, M. S. Sorea, Exact Solutions in Log-Concave Maximum Likelihood Estimation, 2020.  
+[5] V. Baldoni, N. Berline, J. A. De Loera, M. Koppe, M. Vergne, How to integrate a polynomial over a simplex, 2012.  
 
 ## Mentors
 
