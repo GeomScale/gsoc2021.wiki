@@ -6,8 +6,8 @@ Maximum likelihood estimation of a multidimensional log-concave density given a 
 observations. They combine techniques from computational geometry and from non-differentiable
 convex optimisation. The algorithm is implemented in `CRAN` package `LogConcDEAD`. However, the
 algorithm requires the computation of a triangulation of the point-set. Thus, the run-time grows
-exponetially to the dimension and the efficiency of the algorithm is limited for dimensions larger
-than say ~20. The student will implement an approximation algorithm based in [1] using 
+exponentially to the dimension and the efficiency of the algorithm is limited for dimensions larger
+than say ~20. The same holds for the methods in [3, 4]. The student will implement an approximation algorithm based in [1] using 
 Markov Chain Monte Carlo integration to solve the optimization problem that appears in [1].
 
 
@@ -23,6 +23,8 @@ The aim is the new implementation to be the most efficient among existing open s
 
 [1] Madeleine Cule, Richard Samworth, Michael Stewart, Maximum likelihood estimation of a multi‐dimensional log‐concave density, 2010.  
 [2] Laszlo Lovasz, Santosh Vempala, Fast Algorithms for Logconcave Functions: Sampling, Rounding, Integration and Optimization, 2006.  
+[3] Elina Robeva, Bernd Sturmfels, Ngoc Tran, Caroline Uhler, Maximum Likelihood Estimation for Totally Positive Log-Concave Densities, 2018.  
+[4] Alexandros Grosdos, Alexander Heaton, Kaie Kubjas, Olga Kuznetsova, Georgy Scholten, Miruna-Stefana Sorea, Exact Solutions in Log-Concave Maximum Likelihood Estimation, 2020.  
 
 ## Mentors
 
