@@ -17,7 +17,7 @@ The student will use the geometrical representation where the set portfolios is 
 The projects will provide GeomScale with efficient methods to detect low volatility anomaly in a given stock market and thus make an important contribution for practitioners and researchers on computational finance.
 
 
-[1] van der Grient, Bart; Blitz, David; van Vliet, Pim. "Is the Relation between Volatility and Expected Stock Returns Positive, Flat or Negative?"
+[1] van der Grient, Bart; Blitz, David; van Vliet, Pim. "Is the Relation between Volatility and Expected Stock Returns Positive, Flat or Negative?"  
 [2] Ang, Andrew; Hodrick, Robert J.; Xing, Yuhang; Zhang, Xiaoyan (2006). "The Cross-Section of Volatility and Expected Returns"
 
 ## Mentors
