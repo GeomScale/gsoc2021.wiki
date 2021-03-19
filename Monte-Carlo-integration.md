@@ -7,7 +7,9 @@
 Related software package exist starting from [SI](https://CRAN.R-project.org/package=SI) and [cubature]( https://CRAN.R-project.org/package=cubature) R packages  to C++ package [latte-integrale](https://www.math.ucdavis.edu/~latte/software.php). The first can scale to high dimensions but are limited to cubical domains (i.e. high-dimensional cubes) while the later is for more general convex domains (i.e. polytopes). Since [latte-integrale](https://www.math.ucdavis.edu/~latte/software.php) is exact it cannot scale to high-dimensions (typically more than 15 dimensions). Therefore there is a need for efficient software that scales to high-dimensions for general convex domains.  See also [1], [2] for the theory behind sampling and integration, and [3] for a recent development.
 
 [1]. Ming-Hui Chen and Bruce W. Schmeiser. 1996. General Hit-and-Run Monte Carlo sampling for evaluating multidimensional integrals. Oper. Res. Lett. 19, 4 (October 1996), 161–169. DOI:https://doi.org/10.1016/0167-6377(96)00030-2
+
 [2] L. Lovasz, S. Vempala, Fast Algorithms for Logconcave Functions: Sampling, Rounding, Integration and Optimization, 2006.  
+
 [3] V. Baldoni, N. Berline, J. A. De Loera, M. Koppe, M. Vergne, How to integrate a polynomial over a simplex, 2012.  
 
 ## Details of your coding project
