@@ -40,7 +40,7 @@ Students, please do one or more of the following tests before contacting the men
 
 **Easy:** Compile and run `volesti`. Use the R extension to visualize sampling in a polytope.
 
-**Medium:** Use the R extension to sample on the flux space of the metabolic network of [E.coli](bigg.ucsd.edu/models/e_coli_core)
+**Medium:** Use the R extension to sample on the flux space of the metabolic network of [E.coli](http://bigg.ucsd.edu/models)
 
 **Hard:** Move the sample points returned from the **Medium** test in Python and plot the distributions of two co-ordinates (reaction fluxes).
 
