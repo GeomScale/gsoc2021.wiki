@@ -55,4 +55,5 @@ Students, please do one or more of the following tests before contacting the men
 ## Solutions of tests
 
 Students, please post a link to your test results here.
-- AYUSH JAIN, https://github.com/Ayushjain9501, https://github.com/Ayushjain9501/test34
+- EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
+- AYUSH JAIN, https://github.com/Ayushjain9501, https://github.com/Ayushjain9501/test34, invite send for the repository
