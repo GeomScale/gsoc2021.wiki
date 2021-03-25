@@ -57,3 +57,4 @@ Students, please do one or more of the following tests before contacting the men
 Students, please post a link to your test results here.
 - EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
 - AYUSH JAIN, https://github.com/Ayushjain9501, Test Results at : https://github.com/Ayushjain9501/test34
+- Vaibhav Thakkar, [@vaithak](https://github.com/vaithak), Test Results: [Univariate-Truncated-Sampling](https://github.com/vaithak/Univariate-Truncated-Sampling)
