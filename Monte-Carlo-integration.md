@@ -60,3 +60,5 @@ IMPORTANT: For tips ask the mentors!
 
 Students, please post a link to your test results here.  
 
+Pradeep Suthar, [easy test](https://github.com/sutharp777/test-for-geomScale/blob/main/Monte%20Carlo%20Integration/easy-test.md)
+
