@@ -38,7 +38,7 @@ Students, please contact the first and the third mentor after completing at leas
 Students, please do one or more of the following tests before contacting the mentors above.
 
 - Easy: compile and run VolEsti. Use the R extension to visualize sampling in a polytope.
-- Medium: Sample approximate uniformly points from a random generated polytope using the implmented in `volesti` random walks, for various walk lengths. For each sample compute the PSRF and report on the results.
+- Medium: Sample approximate uniformly points from a random generated polytope using the implmented in `volesti` random walks, for various walk lengths. For each sample compute the [PSRF](http://www.stat.columbia.edu/~gelman/research/published/brooksgelman2.pdf) and report on the results.
 - Hard: Implement Gibbs sampler for uniform sampling from a polytope in C++ following the code structure of `volesti`.
 
 ## Solutions of tests
