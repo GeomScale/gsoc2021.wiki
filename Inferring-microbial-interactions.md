@@ -53,3 +53,5 @@ Students, please do one or more of the following tests before contacting the men
 
 ## Solutions of tests
 Students, please post a link to your test results here.
+
+Petros Petsinis, https://github.com/petsi97/geomscale-gsoc2021-tests
