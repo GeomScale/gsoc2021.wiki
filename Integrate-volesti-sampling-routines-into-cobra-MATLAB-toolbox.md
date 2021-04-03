@@ -33,11 +33,11 @@ Students, please contact both mentors below after completing at least one of the
 Students, please do one or more of the following tests before contacting the mentors above.
 
 
-**Easy:** Compile and run `volesti`. Implement a C++ example to sample uniformly from a convex polytope with Coordinate Hit and Run random walk.
+**Easy:** Compile and run the C++ interface of `volesti`.  
 
-**Medium:** Use the cobra MATLAB toolbox to sample from the flux space of the metabolic network of [E.coli](bigg.ucsd.edu/models/e_coli_core) with CHRR algorithm.  
+**Medium:** Use the cobra MATLAB toolbox to sample from the flux space of the metabolic network of [E.coli](bigg.ucsd.edu/models/e_coli_core) with CHRR algorithm of cobra.  
 
-**Hard:** Implement a simple MATLAB wrapper for the C++ implementation of the Coordinate Hit and Run random walk (for uniform sampling) in volesti. Compare its efficiency with CHRR in cobra MATLAB toolbox.  
+**Hard:** Implement a simple MATLAB wrapper for the C++ implementation of the [Coordinate Hit and Run random walk](https://github.com/GeomScale/volume_approximation/blob/develop/include/random_walks/uniform_cdhr_walk.hpp) (for uniform sampling) of volesti. Compare its efficiency with CHRR in cobra MATLAB toolbox.  
 
 <br/>
 
