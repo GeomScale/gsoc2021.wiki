@@ -60,5 +60,7 @@ IMPORTANT: For tips ask the mentors!
 
 Students, please post a link to your test results here.  
 
-Pradeep Suthar, [easy test](https://github.com/sutharp777/test-for-geomScale/blob/main/Monte%20Carlo%20Integration/easy-test.md), [medium test](https://github.com/sutharp777/test-for-geomScale/issues/1), [hard test](https://github.com/sutharp777/test-for-geomScale/issues/2)
+* Pradeep Suthar, [easy test](https://github.com/sutharp777/test-for-geomScale/blob/main/Monte%20Carlo%20Integration/easy-test.md), [medium test](https://github.com/sutharp777/test-for-geomScale/issues/1), [hard test](https://github.com/sutharp777/test-for-geomScale/issues/2)
+
+* Suraj Choubey, [Github Profile](https://github.com/warmachine86), [Link to tests](https://github.com/warmachine86/GeomScale-Tests-2)
 
