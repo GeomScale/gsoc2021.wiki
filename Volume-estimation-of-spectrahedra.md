@@ -37,7 +37,7 @@ Students, please do one or more of the following tests before contacting the men
 
 - Easy: compile and run `volesti`. Use the R extension to visualize sampling in a polytope.
 - Medium: compile the C++ code of `volesti` and run the examples to sample from a spectrahedron according to the exponential distribution.
-- Hard: change the member function `TranformIt()` of spectrahedron class to apply a linear transformation to a spectrahedron.
+- Hard: create a member function `linear_tranformit()` in spectrahedron class to apply to the spectrahedron a linear transformation that is defined by a symmetric rectangular matrix.
 
 ## Solutions of tests
 
