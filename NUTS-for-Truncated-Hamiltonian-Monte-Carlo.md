@@ -21,6 +21,9 @@ The NUTS criterion is used also for non-truncate distributions by [stan](https:/
 a state-of-the-art platform for statistical modelling and high-performance
 statistical computation.  
 
+An alternative to leapfrog set of integrators is presented in this [paper](https://arxiv.org/pdf/1912.03253.pdf)
+and could be extended in the NUTS case.   
+
 ## Details of your coding project  
 
 The student (a) will implement the NUTS criterion for HMC algorithm in C++, (b) will
