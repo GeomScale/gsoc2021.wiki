@@ -47,3 +47,4 @@ Students, please post a link to your test results here.
 - EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
 * Ashish Verma,https://github.com/ashishsun,https://github.com/ashishsun/testsgeom.git
 - Jinhua Xu, Profile: https://github.com/xujhone, Results: https://github.com/xujhone/gsoc2021-volatility-tests
+- Smriti Tiwari, Profile : https://github.com/seepls, Results: https://github.com/seepls/geomscale-project-tests
