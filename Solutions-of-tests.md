@@ -1,1 +1,0 @@
-* Zhongling Xu, Profile: https://github.com/Carlxuzhl, Results: https://github.com/Carlxuzhl/gsoc2021-MLE-estimation-of-log-concave-density
