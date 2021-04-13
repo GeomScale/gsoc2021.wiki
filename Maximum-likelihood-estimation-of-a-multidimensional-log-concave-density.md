@@ -45,3 +45,5 @@ The aim is the new implementation to be the most efficient among existing open s
 
 - Hard: Implement gradient-descent algorithm when additionally, an evaluation oracle is given for the gradient of a strongly convex function. Use the step size of Barzilai–Borwein method. Again you are free to choose if the gradient oracle is written in C++. 
 
+## Solution of Tests
+- Zhongling Xu, Profile: https://github.com/Carlxuzhl, Result: https://github.com/Carlxuzhl/gsoc2021-MLE-estimation-of-log-concave-density
